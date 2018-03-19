@@ -110,13 +110,21 @@ pause
 
 ## So you're auto coin controlling... What is happening and what you can expect to happen next.
 Now I will describe how TumbaCanLindaControl works and what phases it will go through while it's running.
-1. Start up
+1. Start up.
 ![Start up](https://user-images.githubusercontent.com/37423109/37616912-039e5946-2b77-11e8-888e-032eb3975601.PNG)
 * If TumbaCanLindaControl started correctly and you provided the correct wallet passphrase you should see something similar to the screen shot above.
 * The first line tells you the version of TumbaCanLindaContorl that you are running.
 * After the first break, you see your passphrase prompt followed by some startup checks.
 * After the second break, you see your first coin control status report.  Yours will look different than mine.  My status report in the screen shot above is reporting that I have one unspent transaction (no coin control needed) and that I still have to wait 23 hours and 37 minutes before my coins mature and start staking.
-2. Transition from waiting for coins to mature to staking
+2. Transition from waiting for coins to mature to staking.
 ![Mature to staking](https://user-images.githubusercontent.com/37423109/37617463-d1533180-2b78-11e8-8646-c5e5a33e45f4.PNG)
+* The first and second report above show that I'm not yet staking and still have 1 minute then less than 1 minute remaining.
+* The third report shows that I've started staking and that my expected time to earn a reward is 11 hours.
+3.Transition form staking to waiting for a stake to mature.
+![staking to waiting for stake to mature](https://user-images.githubusercontent.com/37423109/37617040-78c8d4b2-2b77-11e8-87f5-442af92ec76d.PNG)
+4. Transition from Waiting for a stake to mature to auto coin control to waiting for confirmations.
+![auto coin control](https://user-images.githubusercontent.com/37423109/37617073-95899abe-2b77-11e8-804c-6f844c879356.PNG)
+5. Transition from waiting for confirmations to waiting for coins to mature.
+![waiting for confirmations to waiting for coins to mature](https://user-images.githubusercontent.com/37423109/37617086-9f3c6a32-2b77-11e8-93bc-0754a07ea8f0.PNG)
 
 
