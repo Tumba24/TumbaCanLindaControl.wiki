@@ -99,4 +99,14 @@ pause
 pause
 ```
 13. Save changes and close StartCoinControl.bat
+## Starting Auto Coin Control
+1. If you're already running the Linda wallet you need to close it first so we can start it with the StartLinda.bat file.  Use TaskManager after closing your Linda wallet and confirm the process has ended.
+2. Double click StartLinda.bat to start your Linda wallet.
+3. Wait for your Linda wallet to fully start.
+4. Double click StartCoinControl.bat.
+5. Enter your Linda wallet's passphrase when prompted.
+6. Press enter.
+7. If you don't see any errors you are now auto coin controlling!
+
+
 
