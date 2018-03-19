@@ -1,4 +1,5 @@
 # Getting Started With Coin Control
+This wiki page explains how to get started with the TumbaCanLindaControl coin control feature.  If you haven't already, please take a look at the [security warning](Security-Warning) page before getting started.
 
 ## Linda Coin Control Prerequisites
 The following prerequisites are required to be installed for LindaCanCoinControl and will not be covered by this wiki.
