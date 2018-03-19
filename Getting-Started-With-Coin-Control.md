@@ -108,5 +108,15 @@ pause
 6. Press enter.
 7. If you don't see any errors you are now auto coin controlling!
 
+## So you're auto coin controlling... What is happening and what you can expect to happen next.
+Now I will describe how TumbaCanLindaControl works and what phases it will go through while it's running.
+1. Start up
+![Start up](https://user-images.githubusercontent.com/37423109/37616912-039e5946-2b77-11e8-888e-032eb3975601.PNG)
+* If TumbaCanLindaControl started correctly and you provided the correct wallet passphrase you should see something similar to the screen shot above.
+* The first line tells you the version of TumbaCanLindaContorl that you are running.
+* After the first break, you see your passphrase prompt followed by some startup checks.
+* After the second break, you see your first coin control status report.  Yours will look different than mine.  My status report in the screen shot above is reporting that I have one unspent transaction (no coin control needed) and that I still have to wait 23 hours and 37 minutes before my coins mature and start staking.
+2. Transition from waiting for coins to mature to staking
+![Mature to staking](https://user-images.githubusercontent.com/37423109/37617463-d1533180-2b78-11e8-8646-c5e5a33e45f4.PNG)
 
 
