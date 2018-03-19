@@ -133,5 +133,8 @@ Now I will describe how TumbaCanLindaControl works and what phases it will go th
 ![waiting for confirmations to waiting for coins to mature](https://user-images.githubusercontent.com/37423109/37617086-9f3c6a32-2b77-11e8-93bc-0754a07ea8f0.PNG)
 * The first report shows that I'm still waiting for confirmations on my auto coin control transaction.
 * The second report shows that I'm not staking and how long my auto coin control transaction has left before it's mature again.
-
+6. Waiting for a payment to yourself.
+![Waiting for a payment](https://user-images.githubusercontent.com/37423109/37617093-a6417b88-2b77-11e8-847e-e6608a60c8d8.PNG)
+* You may see this if the label/account specified in your StartCoinControl.bat file doesn't exist or if there are no coins in the associated address.
+* You may also see this right after an auto coin control transaction is sent while you are waiting for your wallet to recognize the auto coin control transaction as unspent funds.  When this happens, the very next report should recognize the transaction and show you the number of confirmations.
 
