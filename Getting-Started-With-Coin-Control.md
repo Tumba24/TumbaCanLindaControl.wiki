@@ -127,7 +127,7 @@ Now I will describe how TumbaCanLindaControl works and what phases it will go th
 4. Transition from waiting for a stake to mature to auto coin control to waiting for confirmations.
 ![auto coin control](https://user-images.githubusercontent.com/37423109/37617073-95899abe-2b77-11e8-804c-6f844c879356.PNG)
 * The first report shows that I'm still waiting for my stake reward to mature.
-* The second report shows that an auto coin control transaction was initiated.
+* The second report shows that an auto coin control transaction was sent.
 * The third report shows that I'm waiting for confirmations on my auto coin control transaction.
 5. Transition from waiting for confirmations to waiting for coins to mature.
 ![waiting for confirmations to waiting for coins to mature](https://user-images.githubusercontent.com/37423109/37617086-9f3c6a32-2b77-11e8-93bc-0754a07ea8f0.PNG)
