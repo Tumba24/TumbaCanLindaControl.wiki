@@ -52,7 +52,7 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 
 ## Download and Extract the Latest Release
 1. Got to https://github.com/Tumba24/TumbaCanLindaControl/releases.
-2. Download the .zip file for the latest Windows 10 release.
+2. Download the TumbaCanLindaControl_*-win10-x64.zip file for the latest Windows 10 release.
 3. Copy the .zip file to the same folder as your Linda-qt.exe file.
 4. Right click the .zip file next to Linda-qt.exe.
 5. Click "Extract all...".
