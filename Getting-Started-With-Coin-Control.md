@@ -49,3 +49,34 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 15. Click the "-> Send" button in the bottom right corner and not the tab on the left.
 16. Wait for 10 confirmations on this new transaction.
 17. Start back at step 6 on this section and go through to step 9 again to confirm you no longer need to coin control any coins in a "change" address.
+
+## Download the Latest Release
+1. Got to https://github.com/Tumba24/TumbaCanLindaControl/releases.
+2. Download the .zip file for the latest Windows 10 release.
+3. Copy the .zip file to the same folder as your Linda-qt.exe file.
+4. Right click the .zip file next to Linda-qt.exe.
+5. Click "Extract all...".
+6. Click "Extract".
+7. Confirm your Linda-qt.exe folder contents looks like this: (Your path to this folder will be different and that's OK.)
+![Linda-qt.exe folder](https://user-images.githubusercontent.com/37423109/37614576-b3495014-2b70-11e8-99c5-3bf77f23c03f.png)
+8. You can delete the .zip file that you copied over now that it has been extracted.
+9. Go into the TumbaCanLindaControl_* folder that you extracted.
+10. Go into the Scripts\Win10 folder.
+11. Rename the StartCoinControl_build.bat file to "StartCoinControl.bat".
+12. Rename the StartLinda_build.bat file to "StartLinda.bat".
+* Doing steps 11 and 12 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to these files.
+13. Open StartLinda.bat with notepad for editing.
+* StartLinda.bat should look like this:
+```
+@echo off
+start ..\..\..\Linda-qt.exe -server=1 -rpcuser=user -rpcpassword=password -rpcallowip=127.0.0.1 -rpcport=33821
+```
+14. Change -rpcuser to a user name that you define.  For example purposes I'll change mine to "testUser".
+15. Change -rpcpassword to a password that you define.  For example purposes I'll change mine to "testUserPass".
+* StartLinda.bat should look like this: (except for with your -rpcuser and -rpcpassword)
+```
+@echo off
+start ..\..\..\Linda-qt.exe -server=1 -rpcuser=testUser -rpcpassword=testUserPass -rpcallowip=127.0.0.1 -rpcport=33821
+```
+16. Save changes and close StartLinda.bat.
+
