@@ -107,6 +107,7 @@ pause
 5. Enter your Linda wallet's passphrase when prompted.
 6. Press enter.
 7. If you don't see any errors you are now auto coin controlling!
+8. If you did get errors, please see [common errors and solutions](Common-Errors-And-Solutions).
 
 ## So you're auto coin controlling... What is happening and what you can expect to happen next.
 Now I will describe how TumbaCanLindaControl works and what phases it will go through while it's running.
