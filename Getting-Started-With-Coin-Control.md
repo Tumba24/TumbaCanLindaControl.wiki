@@ -28,7 +28,7 @@ This section is a prerequisite to the the next.  If you already have coin contro
 5. Click "OK".
 
 ## Do Manual Coin Control on "Change" adresses.
-TumbaCanLindaControl will auto coin control one label/account and will ignore all other addresses in your wallet.  Because of this, TumbaCanLindaControl will ignore "change" addresses so you will need to manually control these.  These "change" addresses will be used whenever you send less than all of your coins.  Every time you create these addresses you will need to do this manual coin control process.
+TumbaCanLindaControl will auto coin control one label/account and will ignore all other addresses in your wallet.  Because of this, TumbaCanLindaControl will ignore "change" addresses so you will need to manually control these.  These "change" addresses will be used whenever you send less than all of your coins.  Every time you move coins into these addresses you will need to do this manual coin control process.
 1. Open Linda-qt.exe.
 2. Click the "<- Receive" tab on the left.
 3. Right click the address you want to auto coin control.
