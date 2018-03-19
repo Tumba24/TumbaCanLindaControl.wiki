@@ -50,7 +50,7 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 16. Wait for 10 confirmations on this new transaction.
 17. Start back at step 6 on this section and go through to step 9 again to confirm you no longer need to coin control any coins in a "change" address.
 
-## Download the Latest Release
+## Download and Extract the Latest Release
 1. Got to https://github.com/Tumba24/TumbaCanLindaControl/releases.
 2. Download the .zip file for the latest Windows 10 release.
 3. Copy the .zip file to the same folder as your Linda-qt.exe file.
@@ -60,23 +60,43 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 7. Confirm your Linda-qt.exe folder contents looks like this: (Your path to this folder will be different and that's OK.)
 ![Linda-qt.exe folder](https://user-images.githubusercontent.com/37423109/37614576-b3495014-2b70-11e8-99c5-3bf77f23c03f.png)
 8. You can delete the .zip file that you copied over now that it has been extracted.
-9. Go into the TumbaCanLindaControl_* folder that you extracted.
-10. Go into the Scripts\Win10 folder.
-11. Rename the StartCoinControl_build.bat file to "StartCoinControl.bat".
-12. Rename the StartLinda_build.bat file to "StartLinda.bat".
-* Doing steps 11 and 12 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to these files.
-13. Open StartLinda.bat with notepad for editing.
+
+## Edit Win10 Bat Scripts
+1. Go into the TumbaCanLindaControl_* folder that you extracted.
+2. Go into the Scripts\Win10 folder.
+3. Rename the StartCoinControl_build.bat file to "StartCoinControl.bat".
+4. Rename the StartLinda_build.bat file to "StartLinda.bat".
+* Doing steps 3 and 4 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to these files.
+5. Open StartLinda.bat with notepad for editing.
 * StartLinda.bat should look like this:
 ```
 @echo off
 start ..\..\..\Linda-qt.exe -server=1 -rpcuser=user -rpcpassword=password -rpcallowip=127.0.0.1 -rpcport=33821
 ```
-14. Change -rpcuser to a user name that you define.  For example purposes I'll change mine to "testUser".
-15. Change -rpcpassword to a password that you define.  For example purposes I'll change mine to "testUserPass".
+6. Change -rpcuser to a user name that you define.  For example purposes I'll change mine to "testUser".
+7. Change -rpcpassword to a password that you define.  For example purposes I'll change mine to "testUserPass".
 * StartLinda.bat should look like this: (except for with your -rpcuser and -rpcpassword)
 ```
 @echo off
 start ..\..\..\Linda-qt.exe -server=1 -rpcuser=testUser -rpcpassword=testUserPass -rpcallowip=127.0.0.1 -rpcport=33821
 ```
-16. Save changes and close StartLinda.bat.
+8. Save changes and close StartLinda.bat.
+9. Open StartCoinControl.bat with notepad for editing.
+* StartCoinControl.bat should look like this:
+```
+@echo off
+..\..\TumbaCanLindaControl.exe coincontrol user password addressLabel 60000
+pause
+```
+10. Change "user" to the -rpcUser you defined in step 6.
+11. Change "password" to the -rpcPassword you defined in step 7.
+12. Change "addressLabel" to the label of the Linda address that you want to auto coin control.  For example purposes I'll change mine to "TumbaAddr1".
+* StartCoinControl.bat should look like this: (except for with your user, password, and address label)
+* Optional: The "60000" parameter is used to control how frequently the coin control service runs in milliseconds.  The default 60000 is equivalent to 1 minute.
+```
+@echo off
+..\..\TumbaCanLindaControl.exe coincontrol testUser testUserPass TumbaAddr1 60000
+pause
+```
+13. Save changes and close StartCoinControl.bat
 
