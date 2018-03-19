@@ -120,11 +120,18 @@ Now I will describe how TumbaCanLindaControl works and what phases it will go th
 ![Mature to staking](https://user-images.githubusercontent.com/37423109/37617463-d1533180-2b78-11e8-8646-c5e5a33e45f4.PNG)
 * The first and second report above show that I'm not yet staking and how much time is left before staking starts.
 * The third report shows that I've started staking and that my expected time to earn a reward is 11 hours.
-3. Transition form staking to waiting for a stake to mature.
+3. Transition form staking to waiting for a stake reward to mature.
 ![staking to waiting for stake to mature](https://user-images.githubusercontent.com/37423109/37617040-78c8d4b2-2b77-11e8-87f5-442af92ec76d.PNG)
-4. Transition from Waiting for a stake to mature to auto coin control to waiting for confirmations.
+* The first report shows that I'm still staking.
+* The second report shows that I've generated a stake reward but it hasn't matured yet.
+4. Transition from waiting for a stake to mature to auto coin control to waiting for confirmations.
 ![auto coin control](https://user-images.githubusercontent.com/37423109/37617073-95899abe-2b77-11e8-804c-6f844c879356.PNG)
+* The first report shows that I'm still waiting for my stake reward to mature.
+* The second report shows that an auto coin control transaction was initiated.
+* The third report shows that I'm waiting for confirmations on my auto coin control transaction.
 5. Transition from waiting for confirmations to waiting for coins to mature.
 ![waiting for confirmations to waiting for coins to mature](https://user-images.githubusercontent.com/37423109/37617086-9f3c6a32-2b77-11e8-93bc-0754a07ea8f0.PNG)
+* The first report shows that I'm still waiting for confirmations on my auto coin control transaction.
+* The second report shows that I'm not staking and how long my auto coin control transaction has left before it's mature again.
 
 
