@@ -51,7 +51,7 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 17. Start back at step 6 on this section and go through to step 9 again to confirm you no longer need to coin control any coins in a "change" address.
 
 ## Download and Extract the Latest Release
-1. Got to https://github.com/Tumba24/TumbaCanLindaControl/releases.
+1. Go to https://github.com/Tumba24/TumbaCanLindaControl/releases.
 2. Download the TumbaCanLindaControl_*-win10-x64.zip file for the latest Windows 10 release.
 3. Copy the .zip file to the same folder as your Linda-qt.exe file.
 4. Right click the .zip file next to Linda-qt.exe.
