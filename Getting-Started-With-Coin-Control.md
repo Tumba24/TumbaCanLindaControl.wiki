@@ -66,7 +66,7 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 2. Go into the Configs folder.
 3. Rename the CoinControlConfig_build.ini file to "CoinControlConfig.ini".
 * Doing step 3 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to the CoinControlConfig.ini file.
-4. Open CoinControlConfig.ini for editing.
+4. Open CoinControlConfig.ini with notepad for editing.
 * CoinControlConfig.ini should look like this:
 ```
 # This config file should be used with the coincontrol verb.
