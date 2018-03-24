@@ -61,44 +61,78 @@ TumbaCanLindaControl will auto coin control one label/account and will ignore al
 ![Linda-qt.exe folder](https://user-images.githubusercontent.com/37423109/37614576-b3495014-2b70-11e8-99c5-3bf77f23c03f.png)
 8. You can delete the .zip file that you copied over now that it has been extracted.
 
-## Edit Win10 Bat Scripts
+## Edit CoinControlConfig.ini Config File
+1. Go into the TumbaCanLindaControl_* folder that you extracted.
+2. Go into the Configs folder.
+3. Rename the CoinControlConfig_build.ini file to "CoinControlConfig.ini".
+4. Open CoinControlConfig.ini for editing.
+* CoinControlConfig.ini should look like this:
+```
+# This config file should be used with the coincontrol verb.
+
+# Account/label of your address that will be auto coin controlled.
+AccountToCoinControl = accountToCoinControl
+
+# Required number of confirmatiosn before TumbaCanLindaControl considers a transaction locked in.
+RequiredConfirmations = 10
+
+# RPC user used to authenticate with your Linda wallet's RPC JSON API.
+RpcUser = user
+
+# RPC password used to authenticate with your Linda wallet's RPC JSON API.
+RpcPassword = password
+
+# Run frequency in milliseconds.  TumbaCanLindaControl will wait this specified duration between runs.
+# 1 minute is 60000 milliseconds.
+RunFrequencyInMilliSeconds = 60000
+```
+5. Change "accountToCoinControl" to the label of the Linda address that you want to auto coin control. For example purposes I'll change mine to "TumbaAddr1".
+6. Change "user" to a username that you define.  For example purposes I'll change mine to "testUser".
+7. Change "password" to a password that you define.  For example purposes I'll change mine to "testUserPass".  This should be different than your wallet's passphrase.
+* After making the changes in steps 5, 6, and 7 my CoinControlConfig.ini file now looks like this:
+```
+# This config file should be used with the coincontrol verb.
+
+# Account/label of your address that will be auto coin controlled.
+AccountToCoinControl = TumbaAddr1
+
+# Required number of confirmatiosn before TumbaCanLindaControl considers a transaction locked in.
+RequiredConfirmations = 10
+
+# RPC user used to authenticate with your Linda wallet's RPC JSON API.
+RpcUser = testUser
+
+# RPC password used to authenticate with your Linda wallet's RPC JSON API.
+RpcPassword = testUserPass
+
+# Run frequency in milliseconds.  TumbaCanLindaControl will wait this specified duration between runs.
+# 1 minute is 60000 milliseconds.
+RunFrequencyInMilliSeconds = 60000
+```
+8. Confirm your AccountToCoinControl, RpcUser, and RpcPassword settings are correct.
+9. Save changes and close CoinControlConfig.ini.
+
+## Edit Win10 StartLinda.bat Script
 1. Go into the TumbaCanLindaControl_* folder that you extracted.
 2. Go into the Scripts\Win10 folder.
-3. Rename the StartCoinControl_build.bat file to "StartCoinControl.bat".
-4. Rename the StartLinda_build.bat file to "StartLinda.bat".
-* Doing steps 3 and 4 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to these files.
-5. Open StartLinda.bat with notepad for editing.
+3. Rename the StartLinda_build.bat file to "StartLinda.bat".
+* Doing step 3 insures that if you update to a newer version of TumbaCanLindaControl in the future that you don't loose your changes to the StartLinda.bat script.
+4. Open StartLinda.bat with notepad for editing.
 * StartLinda.bat should look like this:
 ```
 @echo off
 start ..\..\..\Linda-qt.exe -server=1 -rpcuser=user -rpcpassword=password -rpcallowip=127.0.0.1 -rpcport=33821
 ```
-6. Change -rpcuser to a user name that you define.  For example purposes I'll change mine to "testUser".
-7. Change -rpcpassword to a password that you define.  For example purposes I'll change mine to "testUserPass".
-* StartLinda.bat should look like this: (except for with your -rpcuser and -rpcpassword)
+5. Change -rpcuser to match the RpcUser variable that you defined in the previous section's step 6.
+6. Change -rpcpassword to match the RpcPassword variable that you defined in the previous section's step 7.
+* After making the changes in steps 5 and 6 my StartLinda.bat file now looks like this:
 ```
 @echo off
 start ..\..\..\Linda-qt.exe -server=1 -rpcuser=testUser -rpcpassword=testUserPass -rpcallowip=127.0.0.1 -rpcport=33821
 ```
+7. Confirm your -rpcuser, and -rpcpassword settings are correct.
 8. Save changes and close StartLinda.bat.
-9. Open StartCoinControl.bat with notepad for editing.
-* StartCoinControl.bat should look like this:
-```
-@echo off
-..\..\TumbaCanLindaControl.exe coincontrol user password addressLabel 60000
-pause
-```
-10. Change "user" to the -rpcUser you defined in step 6.
-11. Change "password" to the -rpcPassword you defined in step 7.
-12. Change "addressLabel" to the label of the Linda address that you want to auto coin control.  For example purposes I'll change mine to "TumbaAddr1".
-* StartCoinControl.bat should look like this: (except for with your user, password, and address label)
-* Optional: The "60000" parameter is used to control how frequently the coin control service runs in milliseconds.  The default 60000 is equivalent to 1 minute.
-```
-@echo off
-..\..\TumbaCanLindaControl.exe coincontrol testUser testUserPass TumbaAddr1 60000
-pause
-```
-13. Save changes and close StartCoinControl.bat
+
 ## Starting Auto Coin Control
 1. If you're already running the Linda wallet you need to close it first so we can start it with the StartLinda.bat file.  Use TaskManager after closing your Linda wallet and confirm the process has ended.
 2. Double click StartLinda.bat to start your Linda wallet.
